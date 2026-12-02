@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2073-time-needed-to-buy-tickets) |
+| [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Simulation
 |  |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0222-count-complete-tree-nodes) |
+| [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
 ## DP on Trees
 |  |
 | ------- |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0973-k-closest-points-to-origin) |
 | [1903-largest-odd-number-in-string](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1903-largest-odd-number-in-string) |
+| [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
 ## Geometry
 |  |
 | ------- |
