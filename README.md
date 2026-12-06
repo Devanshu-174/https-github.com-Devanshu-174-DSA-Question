@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0222-count-complete-tree-nodes) |
 | [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0029-divide-two-integers) |
 | [0973-k-closest-points-to-origin](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0973-k-closest-points-to-origin) |
 | [1903-largest-odd-number-in-string](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1903-largest-odd-number-in-string) |
 | [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
