@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0692-top-k-frequent-words) |
+| [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0328-odd-even-linked-list](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0328-odd-even-linked-list) |
+| [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Two Pointers
 |  |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0506-relative-ranks) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0692-top-k-frequent-words) |
+| [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0860-lemonade-change) |
 | [0973-k-closest-points-to-origin](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0973-k-closest-points-to-origin) |
@@ -293,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0572-subtree-of-another-tree) |
+| [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
 ## Binary Lifting
 |  |
 | ------- |
