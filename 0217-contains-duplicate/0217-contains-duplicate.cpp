@@ -4,10 +4,9 @@ public:
         unordered_set<int> s;
 
         for(int val:nums){
-            if(s.find(val)!=s.end()){
+            if(!s.insert(val).second){
                 return true;
             }
-            s.insert(val);
         }
         return false;
     }
