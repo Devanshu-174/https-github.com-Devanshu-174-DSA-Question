@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0387-first-unique-character-in-a-string) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0973-k-closest-points-to-origin) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0347-top-k-frequent-elements) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0239-sliding-window-maximum) |
@@ -156,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0387-first-unique-character-in-a-string) |
 | [0692-top-k-frequent-words](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0692-top-k-frequent-words) |
@@ -415,4 +420,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0455-assign-cookies) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
