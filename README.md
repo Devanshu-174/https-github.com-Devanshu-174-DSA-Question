@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0692-top-k-frequent-words) |
 | [0706-design-hashmap](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0706-design-hashmap) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Linked List
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1200-minimum-absolute-difference) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Merge Sort
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1046-last-stone-weight) |
 | [1200-minimum-absolute-difference](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2073-time-needed-to-buy-tickets) |
 | [2527-find-xor-beauty-of-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/2527-find-xor-beauty-of-array) |
