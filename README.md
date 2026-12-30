@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0205-isomorphic-strings) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0128-longest-consecutive-sequence](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0215-kth-largest-element-in-an-array) |
@@ -448,4 +450,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0169-majority-element) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Devanshu-174/https-github.com-Devanshu-174-DSA-Question/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
